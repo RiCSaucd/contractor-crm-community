@@ -1,0 +1,12 @@
+{
+  "project": "demo-excavation-01",
+  "trade": "Excavation",
+  "source": "Fictional quote request",
+  "email": "customer@example.test",
+  "events": [
+    {"date":"2026-12-01", "action":"request_quote", "channel":"email"},
+    {"date":"2026-12-02", "action":"withdraw_request", "channel":"email"},
+    {"date":"2026-12-03", "action":"import_older_record", "channel":"email"}
+  ],
+  "expected": {"quote_callback":false, "marketing":false, "pending_tasks":0}
+}
