@@ -1,8 +1,14 @@
-# Contractor CRM community
+# Bidfenna CRM · Contractor community
 
-Help improve how small contractors get from a project lead to a completed estimate. This is the community workspace for an independently developed CRM. Product feedback, accessibility checks, trade terminology and examples of local project data are welcome.
+[Try the free demo](https://bidfenna.com/start.html) · [Share feedback on the sample job](https://github.com/RiCSaucd/contractor-crm-community/issues/2) · [Suggest another workflow](https://github.com/RiCSaucd/contractor-crm-community/issues/new?template=feedback.md)
 
-## Try a fictional job
+Bidfenna helps contractors keep a project brief, the next follow-up and a quote together. Try estimating a fictional driveway grading job in your browser. No account or card is required.
+
+Choose **Try the free demo** → **Try an example** → **View sample project**. Save the lead and schedule an internal review for tomorrow. Could you find the original brief again?
+
+This public project contains MIT-licensed tools, test cases and documentation. The commercial CRM source and customer data stay private. Use fictional details only.
+
+## Test a customer withdrawal
 
 A customer asks for an excavation estimate by email. They request a reply about this one job and give no phone permission. Later they withdraw their request. An older spreadsheet then arrives with the same email.
 
