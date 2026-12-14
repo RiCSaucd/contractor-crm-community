@@ -17,3 +17,16 @@ These are proposed behaviors for review. The commercial application and store si
 Choose a single workflow. Explain what happens today, what should happen and why it matters. For a data source, provide the publisher's documentation, reuse terms, geographic scope and update frequency. Link to the dataset description and omit individual records.
 
 Keep customer details, outreach lists, credentials, private screenshots and security reports out of public issues. Use GitHub private vulnerability reporting if enabled. Submit only material you have permission to share. Participation here grants no access to production records.
+
+## Run locally
+
+Use Node.js 22 or newer. No installation, API credentials or network access required.
+
+```sh
+node check.mjs example.json
+node --test quote.test.mjs
+```
+
+The CLI reads one fictional inquiry and outputs candidate reply channels. Each channel has at most one pending task. A withdrawal takes precedence even when events arrive out of order. Start a separate inquiry for a new request. An import alone never establishes permission. The phone helper compares common North American formats with a supplied local blocklist. It cannot verify ownership, check a national registry or determine whether an outreach action is lawful.
+
+The code, documentation and examples in this repository are available under the [MIT License](LICENSE). Contributions to this repository use the same license.
